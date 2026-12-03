@@ -161,6 +161,7 @@ You can also see the lectures of the 2024 Winter Graduate School on AMO Physics,
 1. “Quantum steampunk,” *Casual Conversations*, [Dartmouth Class of 1969](https://www.dartmouth69.org), online (Sep. 20, 2022). By Nicole Yunger Halpern.
 
 ## Blog posts
+1. [universe gathering in tranquility](https://quantumfrontiers.com/2026/12/02/universe-gathering-in-tranquility/), [Quantum Frontiers](https://quantumfrontiers.com) (Dec. 2, 2026). By Nicole Yunger Halpern.
 1. [For azure views](https://quantumfrontiers.com/2026/11/15/for-azure-views/), [Quantum Frontiers](https://quantumfrontiers.com) (Nov. 15, 2026). By Nicole Yunger Halpern.
 1. [Lunch with Horace Walpole](https://quantumfrontiers.com/2026/10/25/lunch-with-horace-walpole/), [Quantum Frontiers](https://quantumfrontiers.com) (Oct. 25, 2026). By Nicole Yunger Halpern.
 1. [The Quantum Omelette Problem: How Much Energy Belongs to the Yolk?](https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/), [Quantum Frontiers](https://quantumfrontiers.com) (Oct. 11, 2026). By Greeshma Oruganti.
