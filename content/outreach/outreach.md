@@ -77,6 +77,7 @@ You can also see the lectures of the 2024 Winter Graduate School on AMO Physics,
 1. [Quantum steampunk: Thermodynamics meets quantum information](https://www.clubhouse.com/room/M4AGW6eR?utm_campaign=QrYlUVt_ZoGyiI6IVFgGaA-461626&utm_medium=ch_invite), [It's About Time!](https://itsabouttime.club), [Clubhouse](https://www.clubhouse.com) (Nov. 19, 2022). With Nicole Yunger Halpern.
 
 ## Interviews in mainstream media and popular-science books
+1. [*The Great Atom Debate*](https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224/?lens=basic-books), by Paul Halpern, Basic Books (Dec. 1, 2026).
 1. [“Time travel may not break reality, experiments suggest. It may reveal that all of reality exists all at once.”](https://www.popularmechanics.com/science/a73835729/we-might-solve-time-travel-paradoxes/), by Jonathan O'Callaghan, [*Popular Mechanics*](https://www.popularmechanics.com) (Sept. 23, 2026). Interviewee: Nicole Yunger Halpern.
 1. [“Finally! How to get a truly random number — and prove it”](https://www.snexplores.org/article/quantum-random-number-generator), by Tejasri Gururaj, [*Science News Explores*](https://www.snexplores.org) (Sept. 15, 2026). Interviewee: Nicole Yunger Halpern.
 1. [“A conversation with Nicole Yunger Halpern: Insights into quantum thermodynamics”](https://scieye.wordpress.com/2026/08/20/a-conversation-with-nicole-yunger-halpern-insights-into-quantum-thermodynamics/), by Lakshmi Chandrasekharan, *Little Gray Cells Think…* (Aug. 20, 2026). Interviewee: Nicole Yunger Halpern.
