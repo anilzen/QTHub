@@ -61,6 +61,7 @@ You can also see the lectures of the 2024 Winter Graduate School on AMO Physics,
 1. [“Quantum steampunk: The physics of yesterday's tomorrow”](https://event.on24.com/wcc/r/3863571/654CBB543F41A568EE099884563F6E72?partnerref=Nicole), [Physics Today *Webinar: Editor's Series*](https://physicstoday.scitation.org/pto/info/resources/webinars), online (Sep. 8, 2022). By Nicole Yunger Halpern.
 
 ## Podcasts, radio shows, and videos
+1. [“Could a black hole keep time for the entire universe?”](https://www.youtube.com/watch?v=xEKlofA2MjU), [*New Scientist*](https://www.newscientist.com) (Dec. 16, 2026).
 1. [*Epic City with Carolivia Herron*](https://spinitron.com/WOWD/pl/22845308/Epic-City), [*WOWD 94.3 FM Takoma Radio*](https://spinitron.com/WOWD/) (Aug. 11, 2026). Interviewee: Nicole Yunger Halpern.
 1. [Quantum steampunk: we explore the art and science](https://physicsworld.com/a/quantum-steampunk-we-explore-the-art-and-science/), [*Physics World Weekly Podcast*](https://physicsworld.com/l/audio/), [*Physics World*](https://physicsworld.com) (Oct. 30, 2025). Interviewee: Nicole Yunger Halpern.
 1. [“Interview with Nicole Yunger Halpern”](https://www.youtube.com/watch?v=oyIJTOGSmZE), [*Towards StatPhys 2025*](https://www.youtube.com/@fisicadituttiigiorni), [Fisica di Tutti i Giorni](https://www.youtube.com/@fisicadituttiigiorni) (May 9, 2025). Interviewee: Nicole Yunger Halpern.
